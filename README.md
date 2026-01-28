@@ -1,8 +1,4 @@
 # BSTreee
-36.1
-Problem Description and Given Info
-For this assignment you are given the following Java source code files:
-
 ITree.java (This file is complete – make no changes to this file)
 MyBSTree.java (You must complete this file)
 Main.java (You may use this file to write code to test your MyBSTree)
